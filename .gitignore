@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Ignore large files and artifacts
+TripLy - Milestone-1&2.mp4
+uploads/
+.mvn/wrapper/maven-wrapper.properties
+

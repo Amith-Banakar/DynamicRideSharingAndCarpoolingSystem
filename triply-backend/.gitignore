@@ -1,0 +1,16 @@
+# Java / Maven
+target/
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Documents & media
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+*.mp4
